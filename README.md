@@ -6,14 +6,22 @@
 - 🤖 Interest: AI-assisted development & performance optimization.
 
 ---
+# WASM Runner — C++ × WebAssembly Side-Scroller
 
-### 📊 GitHub Stats
-<!-- To są automatyczne statystyki (podmień YOUR_USERNAME) -->
-![Your GitHub stats](https://vercel.app)
-![Top Langs](https://vercel.app)
+A portfolio demo showing **C++ game logic compiled to WebAssembly** with an
+**HTML5 Canvas renderer** communicating through Emscripten Bindings.
+
+```
+game.cpp  ──[em++/embind]──► game.wasm
+                              game.js  (glue loader)
+                                 ▲
+                            index.html
+                         (Canvas 2D renderer
+                          + JS game loop)
+```
 
 ---
 
 ### 🚀 Key Projects
-- **[Nazwa Projektu 1]** – Low-level optimization for THz streaming.
-- **[Nazwa Projektu 2]** – Embedded C++ framework for R&D applications.
+- **[Project 1]** – 
+- **[Project 2]** – 
