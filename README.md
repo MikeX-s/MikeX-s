@@ -20,6 +20,13 @@ game.cpp  ──[em++/embind]──► game.wasm
                           + JS game loop)
 ```
 
+> ### 🕹️ **Interactive WebAssembly Portfolio**
+> Built with **C++20** and compiled to **Wasm** for near-native browser performance.  
+> A gamified experience to explore my GitHub repositories.
+> 
+> **Explore My Work --->** `https://github.com/MikeX-s/cpp-portfolio`
+
+
 ---
 
 ### 🚀 Key Projects
