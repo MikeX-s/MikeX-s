@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there, I'm Mike! 👋
+### Senior Software Engineer | PhD in Photonics | C++ Expert
 
-<!--
-**MikeX-s/MikeX-s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🔭 I’m currently working on: High-performance embedded systems.
+- ⚡ Tech stack: **Modern C++ (17/20/23)**, **Embedded Linux**, **THz Imaging**.
+- 🤖 Interest: AI-assisted development & performance optimization.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 GitHub Stats
+<!-- To są automatyczne statystyki (podmień YOUR_USERNAME) -->
+![Your GitHub stats](https://vercel.app)
+![Top Langs](https://vercel.app)
+
+---
+
+### 🚀 Key Projects
+- **[Nazwa Projektu 1]** – Low-level optimization for THz streaming.
+- **[Nazwa Projektu 2]** – Embedded C++ framework for R&D applications.
