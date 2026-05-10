@@ -17,7 +17,7 @@ A portfolio demo showing **C++ game logic compiled to WebAssembly** with an
 > 
 > **Explore My Work ▼▼▼** 
 
-## `https://github.com/MikeX-s/cpp-portfolio`
+## https://github.com/MikeX-s/cpp-portfolio
 
 
 ---
